@@ -1,0 +1,145 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.75in,bottom=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=2pt}
+
+\begin{document}
+\pagestyle{empty}
+
+%==================== HEADER ====================
+\begin{center}
+{\LARGE \textbf{Sahil Khan}}\\[4pt]
+\href{mailto:sorakayalapetasahilkhan@gmail.com}{sorakayalapetasahilkhan@gmail.com} $\vert$
++91-9491282099\\
+\href{https://github.com/ssaahhil832}{github.com/ssaahhil832} $\vert$
+\href{https://linkedin.com/in/sorakayalapetasahilkhan}{linkedin.com/in/sorakayalapetasahilkhan}\\
+Chittoor, Andhra Pradesh, India
+\end{center}
+
+\vspace{6pt}
+
+%==================== SUMMARY ====================
+\textbf{\large Professional Summary}\\
+\hrule
+\vspace{6pt}
+Computer Science undergraduate(currently in 3-2) with hands-on experience in quantum circuit simulation using Qiskit and exposure to applied problem solving through national-level quantum hackathons. Currently working as a System Tester Intern at an AI startup (Deep Infinity), gaining industry experience in testing and validating AI-based systems. Seeking entry-level roles or internships in quantum software and deep-tech startups.
+
+\vspace{8pt}
+
+%==================== SKILLS ====================
+\textbf{\large Technical Skills}\\
+\hrule
+\vspace{6pt}
+\textbf{Quantum Computing:} Basics of quantum computing, qubits and quantum gates, quantum circuits, quantum measurement, introductory noise models, variational quantum algorithms (academic exposure), NISQ concepts\\[4pt]
+\textbf{Programming Languages:} Python, JavaScript, Java, C, SQL\\[4pt]
+\textbf{Libraries \& Frameworks:} Qiskit (circuit construction, simulation), NumPy, Pandas, Matplotlib\\[4pt]
+\textbf{Web Development:} HTML, CSS, JavaScript, React.js, Node.js, MongoDB (basic)\\[4pt]
+\textbf{Tools \& Platforms:} IBM Quantum Platform, Qiskit Aer (simulator), Jupyter Notebook, Git, GitHub, VS Code\\[4pt]
+\textbf{Mathematics:} Linear algebra, probability and statistics (foundational)
+\vspace{8pt}
+
+%==================== EXPERIENCE ====================
+\textbf{\large Experience}\\
+\hrule
+\vspace{6pt}
+
+\textbf{Project Team Lead — AQVH Quantum Hackathon} \hfill \textit{Sep 2025 -- Oct 2025}\\
+JNTUA College of Engineering, Anantapur
+\begin{itemize}
+\item Led a 4-member team in the All India Quantum Virtual Hackathon (AQVH), working on a quantum software–oriented problem statement
+\item Designed and implemented a prototype quantum job monitoring dashboard using Qiskit with a React and Django-based backend
+\item Integrated IBM Quantum APIs to visualize backend status and quantum job execution details
+\item Qualified for national-level finals among 100+ teams, demonstrating strong problem-solving and collaboration skills
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{System Tester Intern---Deep Infinity} \hfill \textit{Jun 2025 -- Present}\\
+Internship(Remote)
+\begin{itemize}
+\item Performed functional, regression, and exploratory testing on AI-based radiology desktop and mobile applications
+\item Validated application workflows related to radiology reporting, data input, and output accuracy
+\item Identified and documented defects related to application behavior, edge cases, and performance issues
+\item Executed structured test cases and coordinated retesting to ensure issue resolution across releases
+\end{itemize}
+
+
+
+\vspace{6pt}
+
+\textbf{Full Stack Developer — Academic Project} \hfill \textit{May 2025 -- Jul 2025}\\
+EduCycle Project, JNTUA
+\begin{itemize}
+\item Built a student-focused web application using the MERN stack
+\item Implemented user authentication and basic CRUD functionality
+\item Designed responsive user interfaces and integrated frontend with backend services
+\end{itemize}
+
+
+\vspace{8pt}
+
+%==================== PROJECTS ====================
+\textbf{\large Projects}\\
+\hrule
+\vspace{6pt}
+
+\textbf{AQVH Hackathon — Quantum Job Tracker Dashboard} 
+\hfill \textit{Sep 2025 -- Jan 2026}
+\begin{itemize}
+\item Built a web-based dashboard to visualize public quantum computing jobs using IBM Quantum APIs
+\item Displayed real-time job information including job ID, execution status, and backend quantum processor
+\item Visualized backend workload metrics such as queue lengths and device utilization to improve visibility of quantum job execution
+\item Converted raw IBM Quantum API metadata into user-friendly insights for students and developers
+\item Developed using Qiskit with a React frontend and Django backend as part of a national-level hackathon
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{AI Student Inquiry Chatbot} \hfill \textit{Mar 2024 -- May 2024}
+\begin{itemize}
+\item Built a chatbot to automate college admission inquiries using Dialogflow and Firebase
+\item Handled common student queries and reduced manual response effort
+\item Designed basic conversational flows for multiple user intents
+\end{itemize}
+
+
+\vspace{8pt}
+
+%==================== EDUCATION ====================
+\textbf{\large Education}\\
+\hrule
+\vspace{6pt}
+\textbf{Bachelor of Technology in Computer Science \& Engineering} \hfill \textit{2023 -- 2027}\\
+JNTUA College of Engineering, Anantapur \hfill CGPA: 8.7/10.0\\[4pt]
+\textbf{Intermediate (MPC)} \hfill \textit{2021-- 2023}\\
+Sri Chaitanya Junior College, Pileru \hfill 98.4\%\\
+\textbf{High School} \hfill \textit{2016 -- 2021}\\
+Z.P.H.S Boys, Rompicherla \hfill 98.6\%
+
+\vspace{8pt}
+
+%==================== COURSEWORK ====================
+\textbf{\large Relevant Coursework}\\
+\hrule
+\vspace{6pt}
+\textbf{Core CS:} Data Structures and Algorithms, Database Ware and mining, Operating Systems, Computer Networks, Machine Learning Fundamentals\\
+\textbf{Mathematics:} Linear Algebra, Probability and Statistics\\
+\textbf{Quantum (Introductory):} Introduction to Quantum Technologies and Applications
+
+\vspace{8pt}
+
+%==================== CERTIFICATIONS ====================
+\textbf{\large Certifications \& Recognition}\\
+\hrule
+\vspace{6pt}
+\href{https://github.com/ssaahhil832/certifications/blob/main/S%20Sahil%20Khan_Certificate.pdf}{Introduction to Quantum Technologies \& Applications} — QClairvoyance Quantum Labs Pvt. Ltd \textit{(Oct 2025)}\\
+\href{https://github.com/ssaahhil832/certifications/blob/main/aqvh%20certificates.pdf}{AQVH 2025 Quantum Hackathon Finalist} — National-level competition \textit{(Oct 2025)}\\
+\href{https://learn.microsoft.com/en-us/users/sahilkhansorakayalapeta-3371/achievements/fqmppehx}{Introduction to Quantum Computing with Azure Quantum} — Microsoft \textit{(2025)}\\
+\href{https://courses.edx.org/certificates/c98c8ff5e4244b9288c988d4442086c9}{Introduction to Prompt Engineering} — IBM \textit{(Jun 2024)}\\
+\href{https://courses.edx.org/certificates/4999e240cbf1485ab4b4b236c566820f}{EdX Verified Certificate: Models and Platforms} -- edX \textit{(Jun 2024)}
+
+\end{document}
